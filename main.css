@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 75px 169px;
+}
+a{
+    text-decoration: none;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+}
+.links{
+    display: flex;
+    gap: 30px;
+}
+header img{
+    width: 1900px;
+}
+header h1{
+font-weight: 800;
+font-size: 70px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+position: absolute;
+margin-left: 730px;
+margin-top: -270px;
+}
+.s h1{
+font-weight: 600;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+}
+.s p{
+font-weight: 400;
+font-size: 18px;
+line-height: 165%;
+letter-spacing: 0%;
+color: #525C60;
+}
+.d button{
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+background-color: #274C5B;
+padding: 28px 39px;
+border-radius: 10px;
+border: none;
+}
+.d{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.asd{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+section{
+    padding: 75px 169px;
+}
+.btn{
+font-weight: 700;
+font-style: Bold;
+font-size: 25px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+background-color: #274C5B;
+padding: 23px 57px;
+border-radius: 10px;
+border: none;
+}
+.btn1{
+font-weight: 700;
+font-style: Bold;
+font-size: 25px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #274C5B;
+background-color:#EFF6F1;
+padding: 23px 57px;
+border-radius: 10px;
+border: none;
+}
+.f{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.g p{
+font-weight: 400;
+font-size: 18px;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: center;
+color: #525C60;
+}
+.h h1{
+font-weight: 800;
+font-size: 50px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #274C5B;
+}
+.card button{
+font-weight: 600;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: #FFFFFF;
+background-color: #274C5B;
+padding: 5px 12px;
+border-radius: 8px;
+border: none;
+}
+.card h1{
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+margin-left: 20px;
+}
+.car h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+}
+.car{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    margin-left: 10px;
+}
+.card{
+    background-color: #F9F8F8;
+    width: 335px;
+    border-radius: 10px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+.c h1{
+font-weight: 800;
+font-size: 50px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+}
+.btns input{
+    width: 349px;
+height: 80px;
+border-radius: 16px;
+border: none;
+}
+.btns button{
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+background-color: #274C5B;
+padding: 28px 65px;
+border-radius: 10px;
+border: none;
+}
+.btns{
+    display: flex;
+    gap: 30px;
+}
+.c{
+    display: flex;
+    align-items: center;
+    gap: 300px;
+    position: absolute;
+    margin-top: -200px;
+    margin-left: 120px;
+}
+.x{
+    display: grid;
+    place-items: center;
+}
+.v h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+}
+.v p{
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: right;
+color: #525C60;
+}
+.v h2{
+font-weight: 400;
+font-size: 18px;
+line-height: 165%;
+letter-spacing: 0%;
+color: #000000;
+}
+.b p{
+font-weight: 400;
+font-size: 18px;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: center;
+color: #525C60;
+}
+.b img{
+    margin-left: 100px;
+}
+.n h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #274C5B;
+}
+.n p{
+font-weight: 400;
+font-size: 18px;
+line-height: 273%;
+letter-spacing: 0%;
+color: #525C60;
+}
+footer{
+    padding: 75px 169px;
+}
+.vbn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.m p{
+  font-weight: 400;
+font-size: 18px;
+line-height: 273%;
+letter-spacing: 0%;
+text-align: center;
+color: #525C60;  
+}
+
